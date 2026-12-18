@@ -1,0 +1,60 @@
+# ---- Claude Code: personal/machine-local only (team files ARE committed) ----
+# Committed (shared): .claude/CLAUDE.md, .claude/rules/, .claude/settings.json
+# Ignored (personal): local settings + local instructions
+.claude/settings.local.json
+CLAUDE.local.md
+.claude/**/CLAUDE.local.md
+# Auto-memory lives outside the repo (~/.claude/projects/...), nothing to ignore here.
+
+# ---- Secrets / env ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# ---- Python (backend) ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# ---- Android / Kotlin / Gradle ----
+.gradle/
+build/
+app/build/
+.idea/
+local.properties
+*.iml
+*.apk
+*.aab
+*.keystore
+captures/
+# Gradle wrapper IS committed (gradle/wrapper/*, gradlew, gradlew.bat) — do not ignore.
+
+# ---- Node / viewer ----
+viewer/node_modules/
+viewer/dist/
+viewer/.next/
+npm-debug.log*
+
+# ---- Data / captures (may contain PII before redaction; never commit) ----
+*.sqlite
+*.sqlite3
+*.db
+captures-raw/
+screenshots-raw/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
